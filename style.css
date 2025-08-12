@@ -1,0 +1,105 @@
+body {
+    font-family: 'Roboto', sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f7f9;
+    color: #333;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.container {
+    width: 90%;
+    max-width: 800px;
+    background: #fff;
+    padding: 2.5rem;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+    border-radius: 12px;
+}
+
+/* Estilos de la Portada */
+.hero {
+    text-align: center;
+    padding: 2rem 0;
+}
+
+.profile-photo {
+    width: 180px;
+    height: 180px;
+    border-radius: 50%;
+    border: 5px solid #007bff;
+    object-fit: cover;
+    margin-bottom: 1.5rem;
+}
+
+.hero h1 {
+    font-size: 2.5rem;
+    color: #007bff;
+    margin-bottom: 0.5rem;
+}
+
+.hero h2 {
+    font-size: 1.5rem;
+    color: #555;
+    margin-top: 0;
+}
+
+.hero .sena-info {
+    font-size: 1.2rem; 
+    font-weight: bold;
+    color: #007bff; 
+    margin-top: 1rem;
+    margin-bottom: 1.5rem;
+}
+
+/* Estilos de las páginas de contenido */
+.header-internal {
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+.header-internal h1 {
+    font-size: 2rem;
+    color: #007bff;
+    border-bottom: 2px solid #ddd;
+    padding-bottom: 1rem;
+}
+
+.content-section {
+    font-size: 1.1rem;
+    line-height: 1.8;
+}
+
+p strong {
+    color: #007bff;
+}
+
+/* Estilos para los botones de navegación */
+.nav-menu {
+    margin-top: 2rem;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+.nav-button {
+    background-color: #007bff;
+    color: #fff;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 50px;
+    font-weight: bold;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+    text-align: center;
+    border: none;
+    cursor: pointer;
+}
+
+.nav-button:hover {
+    background-color: #0056b3;
+    transform: translateY(-3px);
+}
